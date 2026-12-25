@@ -1,8 +1,8 @@
 # One-Line Cheeseburger Recipe
 
-![make.fun bounty](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)
-![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/jephanz/cheeseburger-recipe-20261225/rank.svg)
-![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/jephanz/cheeseburger-recipe-20261225/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/jephanz/cheeseburger-recipe-20261225/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/jephanz/cheeseburger-recipe-20261225/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 
 A McDonald's-style cheeseburger in one line: a thin smashed 45 g patty
 of 80/20 beef, American cheese, toasted bun, diced onion, pickle,
